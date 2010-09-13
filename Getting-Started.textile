@@ -25,4 +25,14 @@ And some relevant wiki articles to get you started:
 
 h2. How to Help
 
-... the super walkthrough is still in progress. Coming soon!
+Need a little more details with how to help out? Okay, lets walk through this.
+
+h3. Reporting bugs
+
+The easiest way to help with Hackety is to tell me when something's broken! If you find something wrong, go to "the lighthouse":http://hacketyhack.lighthouseapp.com/ and click the "Create new ticket" button with the icon that looks like this: !http://hacketyhack.lighthouseapp.com/images/app/icons/new-ticket.png?1261338620! It'll ask you to sign up or sign in, and once you do, you'll be taken to a form. Put in a title, type out your problem, and click "Create ticket." 
+
+Pretty easy! I'll then assign a ticket to a certain release, and fix your problems! Awesome!
+
+h3. Hacking on Hackety
+
+... coming soon....
