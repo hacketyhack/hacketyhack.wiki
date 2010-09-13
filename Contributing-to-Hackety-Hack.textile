@@ -1,0 +1,13 @@
+So, you'd like to help out with Hackety, would you? Awesome! I'd love your help. Here's how to go about doing it, from easiest to hardest:
+
+.h2 Tell Everyone!
+
+The absolute easiest thing that you can do to help out Hackety Hack is to tell everyone you know! Blog about it, Tweet about it, install it on your mom's computer, whatever! The more people that use Hackety Hack, the more the joy of programming gets spread to all, which is the whole point. So get that word out there!
+
+.h2 Report Bugs
+
+The next easiest thing is to simply complain. Complain a lot. That's the only way things get fixed! Check out the "issues page":http://github.com/steveklabnik/hacketyhack/issues for Hackety, where everyone's complaints get heard! To report an issue, just click the "Create issue" button, and spill your guts! With a big list of problems, they can be easily catalogued and fixed.
+
+h2. Hack on Hackety
+
+Whoah there. This section is going to have to wait till tomorrow, it's a doozy.
