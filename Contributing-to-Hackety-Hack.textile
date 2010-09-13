@@ -10,4 +10,43 @@ The next easiest thing is to simply complain. Complain a lot. That's the only wa
 
 h2. Hack on Hackety
 
-Whoah there. This section is going to have to wait till tomorrow, it's a doozy.
+So you'd like to roll up your sleeves and get dirty, huh? Awesome! Dig in!
+
+h3. Learn about stuff
+
+You have to have some background knowledge about programming to help out with Hackety, but not that much! Here are some wiki pages that will help get you up to speed:
+
+* [[Just Enough Git]]
+* [[Ruby References]]
+* [[About Shoes]]
+* [[An Open Source Overview]]
+
+h3. Set up your environment
+
+First things first, you have to be able to actually run the code! Check out the "README":http://github.com/hacketyhack/hacketyhack/blob/master/README.textile for detailed instructions on building your own copy of Hackety Hack.
+
+h3. Find something to do
+
+You have to have some sort of goal in mind, or else you won't program a thing! There are two ways of figuring out what you should work on:
+
+* Scratch your own itch
+* Check out some Issues
+* Ask the list
+
+The first is a classic Open Source idea: if you don't like something about Hackety, dive in there and change it! Make all the text blue! Write a new feature! Whatever you'd like!
+
+The second is what you should do if you don't know what else to do: scratch someone else's itch! If you check out the "issues page":http://github.com/hacketyhack/hacketyhack/issues, you can see what other people are having problems with, and try to fix one of those things!
+
+Finally, you could also post a note to the mailing list. Just send an email to hacketyhack@librelist.com, and mention that you're working on something! It's also a great way to get help if you're stuck, or to see if someone else is working on the same thing you are.
+
+h3. Push up your changes, and send a pull request
+
+Once you've got something good going, commit your changes, and push them up to GitHub. If you don't know how to do that, check out [[Just Enough Git]] to learn how. Send a pull request, and if the changes are appropriate, they'll get pulled into the main codebase!
+
+h3. Repeat as desired
+
+Go back and find something else to do! The more you contribute, the better Hackety gets for everyone!
+
+h2. Hack on Hackety-Hack.com
+
+You can also check out the source code for "hackety-hack.com":http://github.com/hacketyhack/hackety-hack.com and do the same thing! Check out Issues, add improvements, whatever!
