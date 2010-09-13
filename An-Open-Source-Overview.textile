@@ -30,5 +30,5 @@ h2. So what about Hackety?
 * There are quite a few contributors! You can see everyone with a fork "here":http://github.com/hacketyhack/hacketyhack/network/members.
 * Hackety Hack is discussed on the mailing list, which you can get sent to you by emailing hacketyhack@librelist.com .
 * Bugs are reported either via the list or on the "Issues page":http://github.com/hacketyhack/hacketyhack/issues.
-* The Hackety site is located at http://hackety-hack.com/
+* The Hackety site is located at "http://hackety-hack.com/":http://hackety-hack.com/
 * Lots of documentation is available right here on this wiki!
