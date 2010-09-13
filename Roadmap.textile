@@ -1,0 +1,12 @@
+h2. Current Version - 0.8
+
+* Programs can be created and run
+* Try Ruby works
+* Works with Shoes 3
+
+h2. Version 0.9
+
+* Recreate Hackety Hack user accounts (build a website).
+* The ability to send programs and messages to other users.
+* Lessons
+* Package installers for Windows, Mac, and Linux (.exe, .dmg, .deb)
