@@ -15,7 +15,7 @@ If you already know what all of this stuff is, here's some quick links:
 
 * "Code Repository":http://github.com/steveklabnik/hacketyhack - I prefer forking and pull requests for patches.
 * "Website repository":http://github.com/steveklabnik/hackety-hack.com
-* "Bug Tracking":http://hacketyhack.lighthouseapp.com - Tickets welcome!
+* "Bug Tracking":http://github.com/steveklabnik/hacketyhack/issues - Tickets welcome!
 * "Mailing List":mailto:hacketyhack@librelist.com - This is currently a low-traffic list, but it's a good way to ask questions.
 * "The Blog":http://hacketyhack.heroku.com/blog - General updates about all things Hackety Hack
 
