@@ -1,19 +1,13 @@
-h2. Current Version - 0.8
-
-* Programs can be created and run
-* Try Ruby works
-* Works with Shoes 3
-
-h2. Version 0.9
-
-* Recreate Hackety Hack user accounts (build a website).
-* The ability to send programs and messages to other users.
-* Simple (developer-friendly) documentation for available HH commands and helper methods
-* Lessons
-* Package installers for Windows, Mac, and Linux (.exe, .dmg, .deb)
-
-h2. A Hypothetical Version 1.0
+h2. Version 1.0
 
 * THE TOUR IS UNCANCELLED
-* Tables, and the ability to share them
+* Simple (developer-friendly) documentation for available HH commands and helper methods
 * Pretty (user-friendly) documentation for available HH commands and helper methods
+* Lessons feature working
+* Actual push to get hackety adopted and used by people.
+
+h2. Version 1.1
+
+* Tables feature working
+* Canonical set of initial Lessons that come with Hackety, ability to download other people's lessons from the site
+* possibly automated tests. Not 100% sold on this one yet.
