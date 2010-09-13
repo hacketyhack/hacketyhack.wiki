@@ -1,3 +1,5 @@
-This is a forked repository. Have a look at
-        "whymirror's hacketyhack wiki":/whymirror/hacketyhack
-        for more information.
+This is the new home of hacketyhack.
+
+I'll be looking over everything this weekend and coming up with a plan of attack with what needs to be done. If you'd like to help, please send me a message. If not, expect to see significant work done soon!
+
+Thanks!
