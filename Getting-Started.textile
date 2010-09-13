@@ -1,0 +1,28 @@
+Thanks for taking an interest in Hackety Hack. This page should get you up to speed on how you can help contribute to the project.
+
+h2. Hackety History and Philosophy
+
+_why wrote two articles that laid the foundation for Hackety Hack:
+
+* [[The Little Coder's Predicament]]
+* [[The Hackety Manifesto]]
+
+These are the primary texts for what the project is about, and how it will accomplish its goals.
+
+h2. Developer Links
+
+If you already know what all of this stuff is, here's some quick links:
+
+* "Code Repository":http://github.com/steveklabnik/hacketyhack - I prefer forking and pull requests for patches.
+* "Website repository":http://github.com/steveklabnik/hackety-hack.com
+* "Bug Tracking":http://hacketyhack.lighthouseapp.com - Tickets welcome!
+* "Mailing List":mailto:hacketyhack@librelist.com - This is currently a low-traffic list, but it's a good way to ask questions.
+* "The Blog":http://hacketyhack.heroku.com/blog - General updates about all things Hackety Hack
+
+And some relevant wiki articles to get you started:
+
+* [[Roadmap]]
+
+h2. How to Help
+
+... the super walkthrough is still in progress. Coming soon!
