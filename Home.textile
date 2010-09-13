@@ -1,4 +1,4 @@
-h1=. Welcome to Hackety Hack
+h1=. Welcome to the Hackety Hack Wiki
 !http://hacketyhack.heroku.com/images/hackymouse.gif!
 
 *Hackety Hack* is the coder's starter kit. Programming should be fun, and easy! Hackety Hack provides an *easy and fun* way to *create things with your computer*.
