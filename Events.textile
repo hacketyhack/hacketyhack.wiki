@@ -16,7 +16,7 @@ obj.emit :my_event, "test event", 123
 
 An alternative way to pass parameters to an event is by using a Hash containing @:parameter_symbol => value@ pairs.
 
-pre. emit :my_event, :par1 => "test event", par2 => 123
+pre. emit :my_event, :par1 => "test event", :par2 => 123
 
 h1. Connecting Events
 
