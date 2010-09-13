@@ -1,0 +1,68 @@
+<code>git</code> is a really awesome tool. It's used extensively to manage the source code of Hackety Hack, so it's well worth learning. This is just enough <code>git</code> to get you going.
+
+h2. Getting Git
+
+The first thing that you need... is to install <code>git</code>! Check out the home page to download it for your platform: "http://git-scm.com/":http://git-scm.com/
+
+h2. Using Git to Get Hackety
+
+Okay, so you've got <code>git</code>. Great! Time to make your own copy of the source code and pull it down to your computer! Make sure you've forked "the repository":http://github.com/hacketyhack/hacketyhack on GitHub, which should give you your own repository at http://github.com/YOURUSERNAME/hacketyhack .
+
+From there, type this to clone your fork and get the source:
+
+<code>$ git clone http://github.com/YOURUSERNAME/hacketyhack.git</code>
+
+This will give you a <code>hacketyhack</code> directory, which will contain all of the source code!
+
+Now, hack away! When you're done with your changes, you need to 'commit' them. This tells git that you're ready to share your changes with others. To do this, just type this:
+
+<code>$ git add .</code>
+<code>$ git commit -m "This is what I did."</code>
+
+The '<code>git add .</code>' says "I'd like to add every file to this commit," and the '<code>-m</code>' flag says "This is the message I'd like to use for this commit." Commit messages are really important, so try to write good ones! A good message will explain in a few words what changes you made. This way, it's easy to search through the history of the project to find out things later. Plus, if you've edited a lot of code, other hackers aren't going to want to read hundreds of lines just to see what's going on! They should just be able to read the commit message instead.
+
+Now that you've made a new commit, it's time to tell the world! Run this:
+
+<code>$ git push origin master</code>
+
+... and now if you check out your GitHub, the new commit should show up!
+
+Last, make a post to the mailing list, or send me a pull request by clicking the button on GitHub! I'll check out your changes, and merge them into the main Hackety source!
+
+h2. Updating your Hackety
+
+Once other people have made changes, you'll want to pull them into your copy of the code. When new changes happen, use <code>git fetch</code> and <code>git merge</code> to get them!
+
+First, you'll have to do this one time set up step:
+
+<code>$ git remote add hackety http://github.com/hacketyhack/hacketyhack.git</code>
+
+This will add a remote branch named 'hackety.'
+
+After that's set up, every time you want to get changes, run these two commands:
+
+<code>$ git fetch hackety</code>
+<code>$ git merge hackety/master</code>
+
+<code>git fetch</code> downloads the changes, and <code>git merge</code> merges them into your code.
+
+You may see a message about 'merge conflicts.' This happens when code you were working on changes things that were also changed in the main source. Open the files that git told you about, and look for the lines that look something like this:
+
+<pre><<<<<< HEAD
+  x + 1
+==============
+  x + 2
+>>>>>> LATEST 23f32ec</pre>
+
+This shows the part that's conflicted. In this case, <code>git</code> isn't sure if you want <code>x + 1</code> or <code>x + 2</code>. The '====' line splits between the two versions, and they end between the <<< and >>>s. Just delete the one that doesn't make sense, along with the >>>, <<<, and === lines. Then <code>git commit</code>, and you'll be good!
+
+h2. More Resources
+
+Here are some other things that you can read if you'd like to learn more about <code>git</code>:
+
+# "Git Ready":http://gitready.com/
+# "Git for Computer Scientists":http://eagain.net/articles/git-for-computer-scientists/
+# "Git by example":http://sysmonblog.co.uk/misc/git_by_example/
+# "Git Magic":http://www-cs-students.stanford.edu/~blynn/gitmagic/
+# "ProGit":http://progit.org
+# "A Gaggle of Git Tips":http://www.viget.com/extend/a-gaggle-of-git-tips/
