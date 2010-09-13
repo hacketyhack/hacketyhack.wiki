@@ -2,4 +2,10 @@ This is the new home of hacketyhack.
 
 I'll be looking over everything this weekend and coming up with a plan of attack with what needs to be done. If you'd like to help, please send me a message. If not, expect to see significant work done soon!
 
-Thanks!
+Thanks! 
+-- SteveKlabnik, new custodian of HacketyHack
+
+HacketyHack is "the coder’s starter kit: sound, animation, video, messaging in a low-key ruby environment".  It's intended as a throwback to the early days, the Atari 800 and Commodore 64 days, when a @GOTO 100@ was all it took to go from Using to Creating.
+
+* [[The Hackety Manifesto]] -- _why's overview of the project
+* "The Little Coder’s Predicament":http://wiki.github.com/steveklabnik/hacketyhack/the-little-coders-predicament -- _why's original rant about the un-democratization of programming.
