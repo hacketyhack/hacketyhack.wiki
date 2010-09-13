@@ -17,7 +17,7 @@ If you have contributed to an open source project before, here are some links fo
 
 * "Code Repository":http://github.com/steveklabnik/hacketyhack - I prefer forking and pull requests for patches.
 * "Website repository":http://github.com/steveklabnik/hackety-hack.com
-* "Bug Tracking":http://github.com/steveklabnik/hacketyhack/issues - Tickets welcome!
+* "Bug Tracking":http://github.com/hacketyhack/hacketyhack/issues - Tickets welcome!
 * "Mailing List":mailto:hacketyhack@librelist.com - This is currently a low-traffic list, but it's a good way to ask questions.
 * "The Blog":http://hacketyhack.heroku.com/blog - General updates about all things Hackety Hack
 
