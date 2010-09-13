@@ -1,4 +1,5 @@
-Welcome to the development wiki for Hackety Hack.
+h1=. Welcome to Hackety Hack
+!http://hacketyhack.heroku.com/images/hackymouse.gif!
 
 "HacketyHack":http://github.com/steveklabnik/hacketyhack is "the **coder’s starter kit**: sound, animation, video, messaging in a low-key ruby environment".  It's intended as a throwback to the early days, the Atari 800 and Commodore 64 days, when a @GOTO 100@ was all it took to go from Using to Creating.
 
