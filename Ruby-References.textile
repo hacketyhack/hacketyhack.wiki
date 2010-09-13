@@ -1,0 +1,19 @@
+This  page should help you if you need some help with Ruby!
+
+h2. Brand Newbie
+
+h3. Guides
+
+* For a great introduction to Ruby, just "download Hackety":http://github.com/hacketyhack/hacketyhack/downloads itself!
+* Also check out "Why's (Poignant) Guide to Ruby":http://mislav.uniqpath.com/poignant-guide/.
+* Another great intro to Ruby is the "Pickaxe":http://pragprog.com/titles/ruby/programming-ruby.
+
+h3. Documenation
+
+* "Official Ruby Site":http://www.ruby-lang.org/
+* "Ruby Core RDoc":http://www.ruby-doc.org/core/
+* "Ruby standard library RDoc":http://www.ruby-doc.org/stdlib/
+
+h2. Average Joe
+
+h2. Super Hacker
