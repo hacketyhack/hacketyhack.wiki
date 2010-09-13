@@ -1,9 +1,12 @@
 h1=. Welcome to Hackety Hack
 !http://hacketyhack.heroku.com/images/hackymouse.gif!
 
-*Hackety Hack* is the coder's starter kit. Programming should be fun, and easy! Hackety Hack provides *an easy and fun way to start programming*.
+*Hackety Hack* is the coder's starter kit. Programming should be fun, and easy! Hackety Hack provides an *easy and fun* way to *create things with your computer*.
 
-* "Hackety homepage!":http://hacketyhack.heroku.com/ 
-* "Download Hackety":http://github.com/steveklabnik/hacketyhack/downloads
-* [[The Hackety Manifesto]] -- _why's overview of the project
-* "The Little Coder’s Predicament":http://wiki.github.com/steveklabnik/hacketyhack/the-little-coders-predicament -- _why's original rant about the un-democratization of programming.
+h2. Using Hackety Hack
+
+This wiki is used by people who want to help make Hackety Hack itself. If you'd like to use it, visit the "Hackety Hack website":http://hacketyhack.heroku.com/ to get going!
+
+h2. Helping with Hackety Hack
+
+If you already know programming, check out the [[Getting Started]] page for more information about helping out with Hackety Hack.
