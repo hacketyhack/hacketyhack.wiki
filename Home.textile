@@ -1,12 +1,12 @@
-h1=. Welcome to the Hackety Hack Wiki
+h1=. ¡Bienvenido a la Wiki de Hackety Hack!
 !http://hacketyhack.heroku.com/images/hackymouse.gif!
 
-*Hackety Hack* is the coder's starter kit. Programming should be fun, and easy! Hackety Hack provides an *easy and fun* way to *create things with your computer*.
+*Hackety Hack* es el kit inicial para el programador. ¡Programar debería ser divertido y fácil! Hackety Hack provee una forma *fácil y divertida de _crear_ cosas con tu computadora*.
 
-h2. Using Hackety Hack
+h2. Para usar Hackety Hack
 
-This wiki is used by people who want to help make Hackety Hack itself. If you'd like to use it, visit the "Hackety Hack website":http://hacketyhack.heroku.com/ to get going!
+Esta wiki es usada por gente que quiere ayudar a hacer el propio Hackety Hack. Si lo que quieres es usarlo, ¡visita el "sitio de Hackety Hack":http://hacketyhack.heroku.com/ para empezar!
 
-h2. Helping with Hackety Hack
+h2. Ayudando con Hackety Hack
 
-If you already know programming, check out the [[Getting Started]] page for more information about helping out with Hackety Hack.
+Si ya sabes programar, ojea la página [[Empezando|Getting Started]] para más información sobre como ayudar con Hackety Hack.
