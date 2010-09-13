@@ -50,3 +50,7 @@ Go back and find something else to do! The more you contribute, the better Hacke
 h2. Hack on Hackety-Hack.com
 
 You can also check out the source code for "hackety-hack.com":http://github.com/hacketyhack/hackety-hack.com and do the same thing! Check out Issues, add improvements, whatever!
+
+h2. Hack on Shoes
+
+Hackety is built upon "Shoes":http://shoes.heroku.com/, so any improvements to it will also help out Hackety!
