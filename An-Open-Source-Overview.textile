@@ -22,3 +22,13 @@ While technically any software released under an Open Source license is an "open
 * If a contributor has made an improvement they'd like to be included in the main version, they submit their "patch" to the maintainer, and they decide to include it or not.
 
 All of these different things play a really big, important role in how a project works. 
+
+h2. So what about Hackety?
+
+* Hackety's author is a mystical figure named _why. However, due to a mysterious disappearance, _why is no longer involved with software. 
+* "Steve Klabnik":http://github.com/steveklabnik has stepped up to be the Maintainer. 
+* There are quite a few contributors! You can see everyone with a fork "here":http://github.com/hacketyhack/hacketyhack/network/members.
+* Hackety Hack is discussed on the mailing list, which you can get sent to you by emailing hacketyhack@librelist.com .
+* Bugs are reported either via the list or on the "Issues page":http://github.com/hacketyhack/hacketyhack/issues.
+* The Hackety site is located at http://hackety-hack.com/
+* Lots of documentation is available right here on this wiki!
