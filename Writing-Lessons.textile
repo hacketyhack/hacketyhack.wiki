@@ -1,0 +1,64 @@
+Lessons are written using a ruby *DSL*. Most methods of the DSL are implemented in __app/ui/lessons.rb__, one exception being @lesson_set@ which is implemented in __app/ui/tabs/lessons.rb__.
+
+
+h1. Example
+
+Here follows an example lesson set. 
+
+A *lesson* is like a chapter, each lesson is composed of **pages**. A *lesson set* is a tutorial in the form of a collection of lessons.
+
+<pre>
+lesson_set "Example Lesson Set" do
+  # optional initialization
+  # here a constant and e method have been created
+  init do
+    CONST = "abc"
+    def next_when_editor_opened
+      # go to the next page when the Editor tab gets opened
+      next_when :tab_opened :Editor
+    end
+  end
+
+  lesson "First Lesson"
+  page "first" do
+    para "This is the first page of the first lesson"
+    para "CONST is equal to #{CONST}"
+  end
+  page "Opening the editor" do
+    para "This is the second page, now open the editor"
+    next_when_editor_opened
+  end
+
+  # the pages from here on will be in another lessons
+  lesson "Using the Editor"
+  page "Editor" do
+    para "Very well you opened the Editor tab"
+    para "This lesson contains only one page.."
+  end
+end
+</pre>
+
+
+h1. Basic Methods
+
+The most important methods are the following
+* *@lesson_set@* takes the name of the lesson set as a parameter and wraps all the code that defines the lesson set in a block
+* *@lesson@* indicates the start of a new lesson. The name of the lesson must be passed as an argument
+* *@page@* starts a new page. It must have one parameter containing the title of the page and a block that contains the code describing its content. The code inside the block will be executed with @self@ being an instance of @HH::LessonContainer@. Whenever this class doesn't find a method it will propagate that method to the main application (an instance of @Shoes::App@). This means that inside the block it will be possible to call Shoes methods like @para@, @image@, etc.
+
+
+h1. Other Methods
+
+Some additional methods that can be used when creating lessons.
+* *@init@* gets passed a block with initialization code, this can be used for example to initialize constants or methods. Its content will be called only once, before executing the page blocks
+* *@para@*, *@title@*, *@subtitle@*, *@code@* have been overridden to use different default colors then they have inside Shoes. Other than that they work as usual
+* *@item@* is similar to para but has a smaller font and and gets displayed a little indented. It can be used to write unordered lists
+* *@embed_code@* can be used to embed code which will be displayed with simple ruby syntax highlighting. The first parameter is the string of code that will be displayed. The second optional parameter is used to display a button to run the code, this is done by setting @:run_button@ to @true@
+* *@next_page@* goes to the next page, and is often attached to events.
+
+
+h1. Events
+
+Inside lessons, events can be used to automatically load the next page when the user accomplishes what is described a given page page. When hte page changes, before loading the next page, **all event connections will be deleted**.
+
+@next_when *args@  can be used as a shortcut for @on_event(*args){ next_page }@. If a block is given, it will be used as an additional condition: @next_page@ will be called only if the block evaluates to true, the parameters of the block will be the same as the parameters of the event.
