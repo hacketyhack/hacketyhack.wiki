@@ -9,9 +9,11 @@ _why wrote two articles that laid the foundation for Hackety Hack:
 
 These are the primary texts for what the project is about, and how it will accomplish its goals.
 
-h2. Developer Links
+h2. How to Get Involved
 
-If you already know what all of this stuff is, here's some quick links:
+If you've never contributed to an open source project before... great! I'd love to have your help! Check out the [[Contributing to Hackety Hack]] page for a full walkthrough.
+
+If you have contributed to an open source project before, here are some links for you:
 
 * "Code Repository":http://github.com/steveklabnik/hacketyhack - I prefer forking and pull requests for patches.
 * "Website repository":http://github.com/steveklabnik/hackety-hack.com
@@ -22,15 +24,3 @@ If you already know what all of this stuff is, here's some quick links:
 And some relevant wiki articles to get you started:
 
 * [[Roadmap]]
-
-h2. How to Help
-
-Need a little more details with how to help out? Okay, lets walk through this.
-
-h3. Reporting bugs
-
-The easiest way to help with Hackety is to tell me when something's broken! If you find something wrong, go to "the issues tab":http://github.com/steveklabnik/hacketyhack/issues and hit "Create Issue." Let me know what's broke, and I'll get to work on fixing it!
-
-h3. Hacking on Hackety
-
-... coming soon....
