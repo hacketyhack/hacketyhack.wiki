@@ -6,7 +6,7 @@ The absolute easiest thing that you can do to help out Hackety Hack is to tell e
 
 h2. Report Bugs
 
-The next easiest thing is to simply complain. Complain a lot. That's the only way things get fixed! Check out the "issues page":http://github.com/steveklabnik/hacketyhack/issues for Hackety, where everyone's complaints get heard! To report an issue, just click the "Create issue" button, and spill your guts! With a big list of problems, they can be easily catalogued and fixed.
+The next easiest thing is to simply complain. Complain a lot. That's the only way things get fixed! Check out the "issues page":http://github.com/hacketyhack/hacketyhack/issues for Hackety, where everyone's complaints get heard! To report an issue, just click the "Create issue" button, and spill your guts! With a big list of problems, they can be easily catalogued and fixed.
 
 h2. Hack on Hackety
 
