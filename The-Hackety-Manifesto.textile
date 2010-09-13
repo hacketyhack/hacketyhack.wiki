@@ -10,7 +10,7 @@ I've been told of the Xbox development kit and possible programming of Wii chann
 
 h2. An Aside: We Care, But Not Enough
 
-So, why has nothing been done about this? Maybe our interpreters and IDEs (ewww...) are good enough? Lots of people wrote into say that HTML and JavaScript are the new BASIC. NO!!! You can't be serious!!! So people have to write two languages now, which are intertwined in an almost inexplicable and unfathomable way? This doesn't do it.
+So, why has nothing been done about this? Maybe our interpreters and IDEs (ewww...) are good enough? Lots of people wrote in to say that HTML and JavaScript are the new BASIC. NO!!! You can't be serious!!! So people have to write two languages now, which are intertwined in an almost inexplicable and unfathomable way? This doesn't do it.
 
 Hello world should be one line.
 
