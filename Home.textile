@@ -1,5 +1,5 @@
-h1=. Welcome to the Hackety Hack wiki!
-!http://hackety-hack.com/images/hackymouse.gif!
+h1. Welcome to the Hackety Hack wiki!
+[[http://hackety-hack.com/images/hackymouse.gif | align=center]]
 
 *Hackety Hack* is the coder’s starter kit. Programming should be fun, and easy! Hackety Hack provides an *easy and fun way to create things with your computer.*
 
