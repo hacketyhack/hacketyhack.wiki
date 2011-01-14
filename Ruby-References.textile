@@ -6,7 +6,7 @@ h3. Guides
 
 * For a great introduction to Ruby, just "download Hackety":http://github.com/hacketyhack/hacketyhack/downloads itself!
 * Also check out "Why's (Poignant) Guide to Ruby":http://mislav.uniqpath.com/poignant-guide/.
-* Another great intro to Ruby is the "Pickaxe":http://pragprog.com/titles/ruby/programming-ruby.
+* Another great intro to Ruby is the "Pickaxe":http://pragprog.com/titles/ruby3/programming-ruby-1-9.
 
 h3. Documenation
 
