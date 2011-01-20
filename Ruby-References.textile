@@ -15,6 +15,10 @@ h3. Documenation
 * "Ruby Core RDoc":http://www.ruby-doc.org/core/
 * "Ruby standard library RDoc":http://www.ruby-doc.org/stdlib/
 
+h3. Websites or Blogs
+
+* "RubyLearning.com":http://rubylearning.com/
+
 h2. Average Joe
 
 h2. Super Hacker
