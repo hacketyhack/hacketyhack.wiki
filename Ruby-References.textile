@@ -21,4 +21,8 @@ h3. Websites or Blogs
 
 h2. Average Joe
 
+h3. Books
+
+* "The Well-Grounded Rubyist":http://www.manning.com/black2/
+
 h2. Super Hacker
