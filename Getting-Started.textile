@@ -15,11 +15,11 @@ If you've never contributed to an open source project before... great! I'd love 
 
 If you have contributed to an open source project before, here are some links for you:
 
-* "Code Repository":http://github.com/steveklabnik/hacketyhack - I prefer forking and pull requests for patches.
-* "Website repository":http://github.com/steveklabnik/hackety-hack.com
+* "Code Repository":http://github.com/hacketyhack/hacketyhack - I prefer forking and pull requests for patches.
+* "Website repository":http://github.com/hacketyhack/hackety-hack.com
 * "Bug Tracking":http://github.com/hacketyhack/hacketyhack/issues - Tickets welcome!
 * "Mailing List":mailto:hacketyhack@librelist.com - This is currently a low-traffic list, but it's a good way to ask questions.
-* "The Blog":http://hacketyhack.heroku.com/blog - General updates about all things Hackety Hack
+* "The Blog":http://blog.hackety-hack.com/ - General updates about all things Hackety Hack
 
 And some relevant wiki articles to get you started:
 
