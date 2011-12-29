@@ -1,6 +1,6 @@
 # Welcome to the Hackety Hack wiki!
 
-![hacky mouse](http://hacketyhack.heroku.com/images/hackymouse.gif)
+![hacky mouse](https://github.com/hacketyhack/hacketyhack/raw/master/platform/nix/app.png)
 
 *Hackety Hack* is the coder’s starter kit. Programming should be fun, and easy! Hackety Hack provides an *easy and fun way to create things with your computer.*
 
