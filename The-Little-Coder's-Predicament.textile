@@ -22,7 +22,7 @@ I should mention that Windows is equipped with its own scripting host for develo
 
 h2. The Christmas List
 
-I’m thinking a toy language for consoles and desktops alike could be monumental. I’m ot saying it needs to be cross-platform. A language for GameCube that took advantage of platform-specific features could be more appealing to GameCube users than a language that used a reduced featureset, but could execute on a handheld. Really, we live in a world where both choices should be available.
+I’m thinking a toy language for consoles and desktops alike could be monumental. I’m not saying it needs to be cross-platform. A language for GameCube that took advantage of platform-specific features could be more appealing to GameCube users than a language that used a reduced featureset, but could execute on a handheld. Really, we live in a world where both choices should be available.
 
 As for essential features:
 
