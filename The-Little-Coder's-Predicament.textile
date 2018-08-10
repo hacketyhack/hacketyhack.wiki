@@ -1,4 +1,4 @@
-(Original cached on the "Internet Archive Wayback Machine":http://whytheluckystiff.net/articles/theLittleCodersPredicament.html)
+(Original cached on the "Internet Archive Wayback Machine":https://web.archive.org/web/20090728102438/http://whytheluckystiff.net/articles/theLittleCodersPredicament.html)
 
 h1. The Little Coder's Predicament
 
